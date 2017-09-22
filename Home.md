@@ -1,1 +1,1 @@
-Welcome to the dhFlowEcoPoint wiki!
+dhFlowEcoPoint houses a set of code used for plotting and analyzing Ecological Limit Functions on a point-by-point basis
